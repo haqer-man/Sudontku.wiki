@@ -7,5 +7,6 @@ This is a project I was working on to learn pygame, and I decided to use it as m
 ***
 
 * Color tiles with the same number within a row, column, or subgrid red
+* Shade all tiles with the same number blue upon entering a number
 * Add undo buffer
 * Add grid size options
