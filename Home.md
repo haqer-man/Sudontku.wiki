@@ -10,3 +10,4 @@ This is a project I was working on to learn pygame, and I decided to use it as m
 * Shade all tiles with the same number blue upon entering a number
 * Add undo buffer
 * Add grid size options
+* Add multithreading for performance
